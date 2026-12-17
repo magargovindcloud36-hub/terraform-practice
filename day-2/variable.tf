@@ -1,5 +1,5 @@
 variable "ami"{
-    default "ami-0d8b9c31ac1c908f3"
+    default = "ami-0d8b9c31ac1c908f3"
 }
 
 variable "instance_type" {
