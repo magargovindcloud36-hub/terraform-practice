@@ -1,10 +1,10 @@
 resource "aws_instance" "ec2" {
-    ami = "ami-0a2eca9ccbfc264a8"
-    key_name = "oregon"
+    ami = "ami-013b861a9a786347f"
     instance_type = "t3.micro"
-    vpc_security_group_ids = ["sg-041c9daff7b32de89"]
+    key_name = "oregon"
+    vpc_security_group_ids = [sg-041c9daff7b32de89]
     tags = {
-        Name = "my-server"
+        Name = "my_server"
     }
 }
 
