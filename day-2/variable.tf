@@ -24,12 +24,6 @@ variable "volume_type" {
 
 variable "tags" {
     default = {
-        Name = "my_instance"
-    }
-}
-
-variable "tags" {
-    default = {
         Name = "my_server"
     }
 }
