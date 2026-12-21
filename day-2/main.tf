@@ -8,7 +8,5 @@ resource "aws_instance" "ec2" {
         volume_size = var.volume_size
         volume_type = var.volume_type
     }
-    tags = {
-        Name = "my_instance"
-    }
+      tags = var.tags
 }

@@ -1,5 +1,5 @@
 variable "ami"{
-    default = "ami-0d8b9c31ac1c908f3"
+    default = "ami-013b861a9a786347f"
 }
 
 variable "instance_type" {
@@ -11,7 +11,7 @@ variable "key_name" {
 }
 
 variable "sg" {
-    default = "sg-041c9daff7b32de89"
+    default = ["sg-041c9daff7b32de89"]
 }
 
 variable "volume_size" {
@@ -19,5 +19,17 @@ variable "volume_size" {
 }
 
 variable "volume_type" {
-    default = "gp3"
+    default ="gp3"
+}
+
+variable "tags" {
+    default = {
+        Name = "my_instance"
+    }
+}
+
+variable "tags" {
+    default = {
+        Name = "my_server"
+    }
 }
