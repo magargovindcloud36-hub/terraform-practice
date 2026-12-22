@@ -1,4 +1,4 @@
-variable "ami"{
+variable "ami" {
     default = "ami-013b861a9a786347f"
 }
 
@@ -24,6 +24,6 @@ variable "volume_type" {
 
 variable "tags" {
     default = {
-        Name = "my_server"
+      Name = "my_server"
     }
 }
