@@ -1,6 +1,6 @@
 #!/bin/bash
 dnf update -y
-dnf install nginx-y
+dnf install nginx -y
 systemctl start nginx
 systemctl enable nginx
 rm -rf /usr/share/nginx/html/*
